@@ -7,10 +7,9 @@ export default function SplashScreen() {
   const router = useRouter();
 
   useEffect(() => {
-    // Navigate to chat after 3 seconds
     const timer = setTimeout(() => {
       router.replace('/chat');
-    }, 3000);
+    }, 2500);
 
     return () => clearTimeout(timer);
   }, []);
@@ -19,4 +18,7 @@ export default function SplashScreen() {
     <View style={tw`flex-1 bg-black justify-center items-center`}>
       <Image source={require('../assets/images/splash-icon.png')} resizeMode='contain' style={tw`w-32 h-32`} />
       <Text style={tw`text-white text-3xl font-bold italic`}>YUchat</Text>
-      <Text style={tw`text-gray-400 text-sm mt-2`}>Con
+      <Text style={tw`text-gray-400 text-sm mt-2`}>Connect securely</Text>
+    </View>
+  );
+}
