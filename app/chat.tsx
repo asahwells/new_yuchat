@@ -52,7 +52,6 @@ export default function ChatScreen() {
       }
 
       const data = await response.json();
-      console.log('Toxicity check response:', data);
 
       // Check status based on user requirement
       const isToxic = data.status === 'rejected';
